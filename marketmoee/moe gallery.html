@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michikatsu Tsugikuni Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            color: #e2e2e4;
+            min-height: 100vh;
+            
+         
+            background-image: url('https://i.pinimg.com/1200x/99/9c/d1/999cd15b9ff3bf4f69988f8f6cbbe357.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #251b35; 
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            text-shadow: 0 0 10px #7f3780, 0 0 20px #3b0e53;
+            font-weight: 600;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            width: 220px;
+            height: 165px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #aa6f9a; 
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(127, 55, 128, 0.3);
+            position: relative;
+            z-index: 1;
+            cursor: pointer;
+            background-color: #3b0e53;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                        z-index 0.4s ease, 
+                        box-shadow 0.4s ease, 
+                        border-color 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.4);
+            z-index: 10;
+            border-color: #caafbe; 
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7), 0 0 15px #7f3780;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Michikatsu Tsugikuni (˶ᵔ ᵕ ᵔ˶)</h1>
+
+    <div class="gallery-container">
+        <img class="gallery-item" src="https://i.pinimg.com/736x/7b/a3/31/7ba33117bf6985d8f1516ec23918bc24.jpg" alt="Gallery Image 1">
+        <img class="gallery-item" src="https://i.pinimg.com/736x/df/00/be/df00bed4a6cbd7d79f73fb9318488e9f.jpg" alt="Gallery Image 2">
+        <img class="gallery-item" src="https://i.pinimg.com/736x/dc/67/56/dc6756393f65dccefb61b0d3ff25678c.jpg" alt="Gallery Image 3">
+        <img class="gallery-item" src="https://i.pinimg.com/736x/30/f6/6b/30f66ba346a325f1c4c279c69fe32b07.jpg" alt="Gallery Image 4">
+    </div>
+
+</body>
+</html>

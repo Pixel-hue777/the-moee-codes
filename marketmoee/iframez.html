@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Google Map</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            text-align: center;
+            background-color: #FFF3E3; /* Warm Off-White / Cream */
+            margin: 0;
+            padding: 40px 20px;
+            color: #18597B; 
+        }
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 4px;
+            color: #A22C31;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: #D8CBB9; 
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+        .map-container {
+            display: inline-block;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(24, 89, 123, 0.15);
+            border: 1px solid #D8CBB9;
+            margin-bottom: 30px;
+        }
+        iframe {
+            border: none;
+            border-radius: 4px;
+            display: block;
+        }
+        .button-container {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        button {
+            padding: 12px 24px;
+            background-color: #18597B; 
+            color: #FFF3E3;
+            border: 2px solid transparent;
+            cursor: pointer;
+            border-radius: 4px;
+            font-family: 'Georgia', serif;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        button:hover {
+            background-color: #FFF3E3;
+            color: #A22C31; /* Deep Crimson Red */
+            border-color: #A22C31;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(162, 44, 49, 0.15);
+        }
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>▀▄▀▄▀▄Vive La France▀▄▀▄▀▄</h1>
+    <h2 id="location-title">Colegio de Sta. Rosa Makati</h2>
+    
+    <div class="map-container">
+
+        <iframe id="googlemap" src="https://i.pinimg.com/736x/17/de/20/17de204cf5e458534822c280c88ecc3b.jpg" width="600" height="400" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <div class="button-container">
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5676506.141911657!2d-2.689197275036854!3d45.99658971152681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd54a02933785731%3A0x6bfd3f96c747d9f7!2sFrance!5e0!3m2!1sen!2sph!4v1793933179005!5m2!1sen!2sph', 'France')">FRANCE</button>
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d83998.77816192748!2d2.264634099056304!3d48.85893848455464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2sph!4v1793933305717!5m2!1sen!2sph', 'Paris')">PARIS</button>
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d45246.83955135858!2d-0.6272115616308456!3d44.86377128041649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5527e8f751ca81%3A0x796386037b397a89!2sBordeaux%2C%20France!5e0!3m2!1sen!2sph!4v1793933418859!5m2!1sen!2sph', 'Bordeaux')">BORDEAUX</button>
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21022.776514896956!2d2.0985952249338022!3d48.80389743067149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e67db475f420bd%3A0x869e00ad0d844aba!2s78000%20Versailles%2C%20France!5e0!3m2!1sen!2sph!4v1793933499846!5m2!1sen!2sph', 'Versailles')">VERSAILLES</button>
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46221.293999180656!2d3.832969925333455!3d43.61006289926543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b6af0725dd9db1%3A0xad8756742894e802!2sMontpellier%2C%20France!5e0!3m2!1sen!2sph!4v1793933640156!5m2!1sen!2sph', 'Montpellier')">MONTPELLIER</button>
+        <button onclick="updateMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43874.068124835016!2d0.33026270679380004!3d46.58468204588203!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47fdbe72439eb3ab%3A0x97de2319c5e09093!2s86000%20Poitiers%2C%20France!5e0!3m2!1sen!2sph!4v1793933818629!5m2!1sen!2sph', 'Poitiers')">POITIERS</button>
+    </div>
+
+    <script>
+        function updateMap(url, title) {
+            document.getElementById('googlemap').src = url;
+            document.getElementById('location-title').innerText = title;
+        }
+    </script>
+</body>
+</html>

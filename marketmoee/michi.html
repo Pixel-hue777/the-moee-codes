@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>/ᐠ˵- ⩊ -˵マ</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-image: url("https://i.pinimg.com/736x/8b/af/9e/8baf9ea65325086a9f8d3527a3c08061.jpg");
+            background-size: cover;          
+            background-position: center;     
+            background-repeat: no-repeat;    
+            background-attachment: fixed;    
+            background-color: rgba(0, 0, 0, 0.4); 
+            background-blend-mode: multiply;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        .main {
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 200px);
+            gap: 20px;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        img:hover {
+            filter: brightness(150%);
+            transform: translateY(-10px) rotate(2deg);
+        } /* <-- FIXED: Added missing closing bracket here */
+
+        .main:hover > :not(:hover) {
+            filter: blur(5px);
+            opacity: 0.5;
+        }
+
+        button {
+            background-color: bisque;
+            color: brown;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            transition: all 0.5s ease;
+            cursor: pointer;
+            margin-top: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        button:hover {
+            background-color: rgb(237, 183, 237);
+            transform: scale(1.1); 
+            color: white; 
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <img src="https://i.pinimg.com/736x/33/22/c4/3322c4ae5de53a2cd56270e76413106a.jpg" alt="Kokushibo 1">
+        <img src="https://i.pinimg.com/736x/47/ce/29/47ce29ab2b67ca7d8624d43d1ee74666.jpg" alt="Kokushibo 2">
+        <img src="https://i.pinimg.com/736x/11/79/c4/1179c4e1d16d0c3f11c588148eeff187.jpg" alt="Kokushibo 3">
+        <img src="https://i.pinimg.com/736x/b7/71/e5/b771e5adf37780cfd729b783ad82f8cb.jpg" alt="Kokushibo 4">
+        <img src="https://i.pinimg.com/736x/bc/3e/c8/bc3ec86d8ec4dba2591e440f58e529c8.jpg" alt="Kokushibo 5">
+        <img src="https://i.pinimg.com/736x/43/30/67/4330677ec166cf9b672b2753c0b7d405.jpg" alt="Kokushibo 6">
+    </div>
+
+    <button>(๑•́ ω •̀๑)</button>
+
+</body>
+</html>

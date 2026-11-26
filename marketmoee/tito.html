@@ -1,0 +1,141 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>WHO ARE YOU???</title> 
+  <style>
+    body {
+      font-family: "Courier New", monospace;
+      background-image: url('your_image.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ffffff;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background-color: rgba(20, 20, 20, 0.85);
+      border: 3px double #ffffff;
+      padding: 25px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+      box-sizing: border-box;
+    }
+
+    label {
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"], textarea {
+      font-family: "Courier New", monospace;
+      width: 100%;
+      background-color: #111111;
+      color: #00ff00;
+      border: 1px solid #ffffff;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, textarea:focus {
+      outline: none;
+      border-color: #00ff00;
+    }
+
+    button {
+      font-family: "Courier New", monospace;
+      width: 100%;
+      background-color: #333333;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .radio-group {
+      margin-bottom: 20px;
+    }
+
+    .radio-item {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .radio-item input {
+      margin-right: 10px;
+    }
+  </style>
+</head> 
+<body>
+
+  <h1>CHOOSE YOUR PHIGHTER (,,>﹏<,,)</h1> 
+  
+  <form action="mailto:valanddom@gmail.com" method="POST" enctype="text/plain">
+    
+    <!-- Phighter Selection Group -->
+    <div class="radio-group">
+      <div class="radio-item">
+        <input type="radio" id="subspace" name="phighter" value="subspace" checked> 
+        <label for="subspace">subspace (,,>﹏<,,)</label> 
+      </div>
+      <div class="radio-item">
+        <input type="radio" id="banhammer" name="phighter" value="banhammer"> 
+        <label for="banhammer">banhammer (..◜ᴗ◝..)</label> 
+      </div>
+      <div class="radio-item">
+        <input type="radio" id="boombox" name="phighter" value="boombox"> 
+        <label for="boombox">boombox (..◜ᴗ◝..)x</label> 
+      </div>
+      <div class="radio-item">
+        <input type="radio" id="biograft" name="phighter" value="biograft"> 
+        <label for="biograft">biograft (¬`‸´¬)</label> 
+      </div>
+    </div>
+
+    <!-- User Details Fields -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    <br><br>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" value="roblox">
+    <br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body> 
+</html>
